@@ -48,7 +48,7 @@ function Navbar() {
           </Link>
 
           <div className={styles.rightContainer}>
-            {!isMobile && <ButtonLink href="mailto:azrouamine122@gmail.com" label="GET IN TOUCH" />}
+            {!isMobile && <ButtonLink href="mailto:ec0d@proton.me" label="GET IN TOUCH" />}
             <MenuButton />
           </div>
         </div>
